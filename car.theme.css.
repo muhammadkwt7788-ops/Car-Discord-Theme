@@ -1,1 +1,22 @@
+/**
+ * @name Car Theme
+ * @description White Honda car background
+ * @author NYX
+ */
 
+/* خلفية السيارة */
+.visual-refresh {
+    background: transparent !important;
+}
+
+#app-mount {
+    background: transparent !important;
+}
+
+body {
+    background: url("https://cdn.discordapp.com/attachments/1587623946839396424/1587634256056951035/10.jfif?ex=6b35a71f&is=6b34559f&hm=84106dd776937e6d4daa480e082c4ac4f8fbe70fdbbdf8a600a778836af96a05&") center center / cover fixed no-repeat !important;
+}
+
+#app-mount {
+    background-color: rgba(0,0,0,0.35) !important;
+}
